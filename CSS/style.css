@@ -1,0 +1,28 @@
+@import url(../CSS/home_style.css);
+@import url(../CSS/purpose.css);
+@import url(../CSS/chance.css);
+@import url(../CSS/product.css);
+@import url(../CSS/quality.css);
+@import url(../CSS/howItWorks.css);
+@import url(../CSS/questions.css);
+@import url(../CSS/serve.css);
+@import url(../CSS/footer.css);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}   
+body {
+    font-family: 'Circe';
+    font-display: swap;
+}
+:root {
+    --main--color:#364C76;
+    --text--color:#fff;
+    --text--colorTwo:#414141;
+    --link--color:#6A6A6A;
+    --font--weightBold:700; 
+    --font--weightThin:400;
+    --text--size:1rem;
+    --title--size:2.25rem;
+}

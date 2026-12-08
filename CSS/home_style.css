@@ -1,0 +1,226 @@
+#home {
+    /* max-width: 1920px; */
+    height: 100vh;
+    margin: 0 auto 100px;
+}
+header {
+    max-width: 1920px;
+    margin: 0 auto;
+}
+header nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    background-color: #F1F1F1;
+    padding: 16px 0;
+}
+header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+header nav li {
+    list-style-type: none;
+} 
+header nav li a {
+    text-decoration: none;
+    font-size: var(--text--size);
+    font-weight: var(--font--weightThin);
+    text-transform: uppercase;
+    color: var(--link--color);
+    position: relative;
+}
+header nav li a::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 3px;
+    background: #00c5de;
+    transition: all 0.5s linear;
+}
+header nav li a:hover {
+    color: #000;
+}
+header nav li a:hover::before {
+    width: 100%;
+}
+
+header nav button {
+    padding: 14px 37px;
+    border-radius: 60px;
+    border: 1px solid #00c5de;
+    font-size: var(--text--size);
+    font-weight: var(--font--weightThin);
+    text-transform: uppercase;
+    color:#00C5DE;
+    transition: all 0.5s linear;
+    cursor: pointer;
+}
+header nav button:hover {
+    background-color: #00C5DE;
+    color: var(--text--color);
+}
+header nav select {
+    padding: 8px 5px;
+    border: none;
+    border-radius: 13px;
+    outline: none;
+    appearance: none;
+}
+header nav select>option {
+    font-size: 15px;
+    font-weight: var(--font--weightThin);
+    color: #000;
+
+}
+.header_aside_menu {
+    display: none;
+}
+.header_aside_menu img{
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+}
+header .header_line {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(0, 0, 0, 0.2);
+    margin-bottom: 10px;
+}
+/* main section */
+main {
+    max-width: 1920px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+.main_container {
+    width: 85%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 100px 0 70px 0;
+}
+.main_container h1 {
+    max-width: 923px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.main_container .main_linkTitle {
+    font-size: 64px;
+    font-weight: var(--font--weightBold);
+    line-height: 77px;
+    color: #00C5DE;
+    text-decoration: none;
+}
+.main_container p {
+    font-size: 24px;
+    font-weight: var(--font--weightThin);
+    color: var(--link--color);
+    line-height: 77px;
+    margin-bottom: 32px;
+}
+.main_container .main_btn {
+    position: relative;
+    z-index: 10;
+    padding: 6px 22px 4px 22px;
+    border-radius: 61px;
+    border: 1px solid #00C5DE;
+    background-color: #00C5DE;
+    color: var(--text--color);
+    text-align: center;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 40px;
+    text-transform: uppercase;
+    transition: all .5s linear;
+    cursor: pointer;
+}
+.main_container .main_btn:hover {
+    background-color: var(--text--color);
+    color: #00C5DE;
+}
+.main_container .main_cams_images {
+    width: 85%;
+    margin: 0 auto;
+    height: 525px;
+    position: relative;
+    top: -150px;
+}
+.main_container .main_cams_images img {
+    position: absolute;
+    bottom: 0;
+}
+.main_img_phone{
+    left: -17%;
+    top: 10%;
+}
+.main_img_bullet{
+    width: 500px;
+    left: 14%;
+    top: 35%;
+    z-index: -2;
+}
+.main_img_dome{
+    left: 55%;
+    transform: translateX(-50%);  
+}
+.main_img_cube {
+    right: 21%;
+    z-index: 2;
+}
+.main_img_stand {
+    right: 0;
+    width: 295px;
+}
+
+/* main bg part */
+.mainBG {
+    position: absolute;
+    /* top: 5%; */
+    object-fit: cover;
+    z-index: -10;
+}
+.main_bg-left {
+    left: 0%;
+    top: 0;
+    filter: blur(10px);
+}
+.main_bg-right {
+    right: -15%;
+    top: 0;
+    filter: blur(10px);
+}
+.mainVector_left {
+    left: 1%;
+    top: 28%;
+    filter: blur(2px);
+}
+.mainVector_right {
+    right: 1%;
+    top: 28%;
+    filter: blur(2px);
+
+}
+
+@media(max-width:1050px){
+    header nav {
+        justify-content: space-between;
+    }
+    header nav ul,button,select {
+        display: none;
+    }
+    .header_aside_menu {
+        display: block;
+    }
+    .main_container .main_cams_images{
+        width: 95%;
+        display: none;
+    }
+    
+}

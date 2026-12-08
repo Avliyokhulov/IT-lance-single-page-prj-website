@@ -1,0 +1,134 @@
+.chance_container {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 80px 0 80px 0;
+    position: relative;
+    overflow: hidden;
+}
+.chance_container h2 {
+    font-size: var(--title--size);
+    font-weight: var(--font--weightBold);
+    line-height: 77px;
+    text-transform: uppercase;
+    text-align: center;
+    color: #364C76;
+    margin-bottom: 40px;
+}
+.chance_container .chance_cards {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    width: 85%;
+    margin: 0 auto;
+}
+.chance_cards .chance_card {
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+.chance_card .chance_card_head {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.chance_cards .chance_card .chance_wideImg{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.5s linear;
+}
+.chance_cards .chance_card .chance_wideImg:hover {
+    transform: scale(1.2);
+}
+.chance_card .icon_rounded_radius {
+    width: 81px;
+    height: 81px;
+    padding: 7px;
+    border: 3px dashed #00C5DE;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.chance_card .chance_icon{
+    background-color: #00C5DE;
+    padding: 17px;
+    border-radius: 50%;
+}
+.chance_cards .chance_card .chance_card_body {
+    text-align: center;
+    padding: 0 10px;
+}
+.chance_cards .chance_card h3 {
+    font-size: 20px;
+    font-weight: var(--font--weightBold);
+    line-height: 37px;
+    color: #00C5DE;
+}
+.chance_cards .chance_card p {
+    font-size: var( --text--size);
+    font-weight: var( --font--weightThin);
+    line-height: 24px;
+    color: var(--text--colorTwo);
+}
+.chance_frame_left,.chance_frame_right {
+    width: 400px;
+    height: 288px;
+    background-color: rgba(55, 113, 225, 0.22);
+    border-radius: 40%;
+    filter: blur(100px);
+    position: absolute;
+}
+.chance_frame_left {
+    left: -15%;
+    top: 50%;
+    transform: translateY(-60%);
+}
+.chance_frame_right {
+    right: -15%;
+    top: 20%;
+}
+.chanceFrameImage_left {
+    position: absolute;
+    left: 0;
+    top: 50%;
+}
+.chanceFrameImage_right {
+    position: absolute;
+    right: -1%;
+    top: 35%;
+}
+.chance_vector {
+    position: absolute;
+    z-index: -10;
+}
+.firstVc {
+    top: 30%;
+    left: 30%;
+}
+.secondVc {
+    top: 32%;
+    right: 7%;
+}
+.thirdVc {
+    top: 51%;
+    left: 63%;
+}
+.fourthVc {
+    bottom: 20%;
+    left: 35%;
+}
+.fifthVc {
+    bottom: 20%;
+    right: 122px;
+}
+
+@media(max-width:1050px){
+    .chance_container .chance_cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

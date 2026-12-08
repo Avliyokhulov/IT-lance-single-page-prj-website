@@ -1,0 +1,212 @@
+.quality_container {
+    max-width: 1920px;
+    padding: 80px 0;
+    margin: 0 auto;
+    position: relative;
+}
+.qua_back_img {
+    position: absolute;
+}
+.qua_frm_left {
+    left: 0;
+    bottom: 20%;
+}
+.qua_frm_right {
+    right: 0;
+    top: 20%;
+}
+.qua_bg {
+    right: 0;
+    bottom: 0;
+    z-index: -3;
+}
+.qua_vct {
+    top: 5%;
+    left: 61%;
+    z-index: -2;
+}
+.quality_content {
+    width: 85%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+}
+.quality_title {
+    font-size: var(--title--size);
+    font-weight: var(--font--weightBold);
+    color: var(--main--color);
+    line-height: 77px;
+    text-align: center;
+    text-transform: uppercase;
+}
+.quality_title span {
+    font-weight: 800;
+}
+.quality_img_frame {
+    width: 100%;
+    height: 669px;
+    padding: 15px;
+    border: 2px solid #00C5DE;
+    border-radius: 20px;
+}
+.quality_img_frame .quality_img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.quality_nums-Order {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.quality_num {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.quality_num_value {
+    border: 2px dashed #00C5DE;
+    border-radius: 50%;
+    padding: 5px;
+}
+.quality_num_value h3{
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: var(--font--weightBold);
+    color: transparent;
+    background-color: #fff;
+    padding: 3px 15px;
+    border-radius: 50%;
+    -webkit-text-stroke:1px #00C5DE;
+    transition: all 0.2s linear;
+}
+.quality_num_value h2:hover{
+    background-color: #00C5DE;
+    -webkit-text-stroke:1px #fff;
+}
+.quality_num_dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    padding: 5px;
+    border: 1px solid #00C5DE;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.quality_num_dot:hover {
+    background-color: #00C5DE;
+
+}
+.quality_num_dot:hover span {
+    background:linear-gradient(to left, #fff , #fff);
+
+}
+.quality_num_dot span{
+    background: linear-gradient(to left, rgba(0, 197, 222, 1),rgba(11, 127, 176, 1));
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    position: relative;
+    display: block;
+}
+.quality_num_line {
+    width: 100%;
+    height: 2px;
+    background-color: #00C5DE;
+    position: relative;
+    top: -50px;
+}
+.quality_sizes_sc {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+    position: relative;
+    z-index: 7;
+}
+.quality_size {
+    border-radius: 20px;
+    padding: 7px;
+    /* border: 1px solid red; */
+    box-shadow: 0 0 10px rgba(54, 76, 118, 0.11);
+    position: relative;
+    z-index: 10;
+    opacity: 0.5;
+}
+.quality_size::before {
+    content: "";
+    width: 28px;
+    height: 28px;
+    box-shadow:-3px -3px 10px rgba(54, 76, 118, 0.11);
+    background-color: #fff;
+    position: absolute;
+    z-index: -10;
+    left: 50%;
+    top: -10px;
+    transform: translateX(-50%) rotate(45deg);
+    /* clip-path: polygon(0 0,100% 0, 100% 100%,0 100%); */
+    
+}
+.qua_active_size {
+    opacity: 1;
+}
+.qua_size_info{
+    padding: 18px 40px 24px;
+    border-radius: 20px;
+    border: 2px dashed #00C5DE;
+    position: relative;
+    z-index: 5;
+}
+.quality_size h3{
+    font-size: 1.5rem;
+    font-weight: var(--font--weightBold);
+    color: #00C5DE;
+    text-align: center;
+}
+.quality_size p{
+    font-size: 1.25rem;
+    font-weight: var(--font--weightThin);
+    color: var(--text--colorTwo);
+    line-height: 24px;
+}
+.quality_size span {
+    color: #00C5DE;
+}
+.quality_btn {
+    background-color: #00C5DE;
+    color: var(--text--color);
+    border: 1px solid #00C5DE;
+    border-radius: 61px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 800;
+    text-align: center;
+    text-transform: uppercase;
+    transition: all 0.5s linear;
+    cursor: pointer;
+}
+.quality_btn:hover {
+    background-color: var(--text--color);
+    color: #00C5DE;
+
+}
+
+@media(max-width:1050px){
+    .quality_nums-Order {
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    .quality_sizes_sc{
+        flex-wrap: wrap;
+    }
+}

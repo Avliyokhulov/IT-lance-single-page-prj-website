@@ -1,0 +1,31 @@
+.serve_container {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 93px 0;
+}
+.serve_content {
+    width: 85%;
+    margin: 0 auto;
+}
+.serve_title {
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    font-size: var(--title--size);
+    font-weight: var(--font--weightBold);
+    line-height: 50px;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--main--color);
+    margin-bottom: 25px;
+}
+.serve_content h1>span {
+    font-weight: 800;
+}
+.serve_content p {
+    font-size: var( --text--size);
+    font-weight: var(--font--weightThin);
+    color: var(--main--color);
+    line-height: 24px;
+    margin-bottom: 25px;
+}
